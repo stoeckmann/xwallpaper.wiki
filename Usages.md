@@ -1,4 +1,4 @@
-# Types of Operation
+# Modes of Operation
 
 Setting wallpapers with xwallpaper happens in six distinct modes which have to be supplied as command line arguments.
 In order to graphically show how wallpapers are placed on the screen, let's assume a single 1080p monitor, i.e. a monitor with a resolution of 1920x1080 pixels.
