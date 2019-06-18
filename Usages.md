@@ -43,6 +43,6 @@ Zooms image in our out to fill the monitor's output without triggering black pix
 
 # Graphical Representation
 
-This picture available [from pexels.com](https://www.pexels.com/photo/aerial-photography-of-blue-river-between-mountains-1853371/) is a showcase of the operational modes. Please note that stretch will use the whole input picture but compresses vertically, which means that the visible aspect ratio is different from the input file.
+This showcase uses a wallpaper available [from pexels.com](https://www.pexels.com/photo/aerial-photography-of-blue-river-between-mountains-1853371/) to graphically represent the operational modes. Please note that stretch will use the whole input picture but compresses vertically, which means that the visible aspect ratio is different from the input file.
 
 ![showcase](https://www.stoeckmann.org/xwallpaper/modes.jpg)
