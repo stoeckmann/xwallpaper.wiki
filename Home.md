@@ -1,6 +1,7 @@
 # Welcome to the xwallpaper wiki!
 
 * [Basic Usage](Basic-Usage)
+* [Advanced Usage](Advanced-Usage)
 
 ## Getting Started
 
