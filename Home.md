@@ -1,3 +1,3 @@
 Welcome to the xwallpaper wiki!
 
-* [Usages](Usages)
+* [Basic Usage](Basic Usage)
