@@ -39,7 +39,7 @@ Image is repeated on X and Y axis until screen is filled. This mode basically on
 
 `$ xwallpaper --zoom image.jpg`
 
-Zooms image in our out to fill the monitor's output without triggering black pixels around the image. In this scenario, it means that 4000+4202+0+899 is drawn on the output. Compared to --maximize this means that upper and lower hand pixels are dismissed from the input when necessary.
+Zooms image in or out to fill the monitor's output without triggering black pixels around the image. In this scenario, it means that 4000+4202+0+899 is drawn on the output. Compared to --maximize this means that upper and lower hand pixels are dismissed from the input when necessary.
 
 # Graphical Representation
 
