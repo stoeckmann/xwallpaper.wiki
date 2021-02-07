@@ -18,3 +18,7 @@ For the most common case use `xwallpaper --zoom file.jpg`.
 | feh --bg-tile file.jpg       | xwallpaper --tile file.jpg     |
 | feh --no-xinerama ...        | xwallpaper --no-randr ...      |
 | feh --xinerama-index INT ... | xwallpaper --output STR ...    |
+
+## Video Tutorial
+
+Brodie Robertson created a very nice video overview of xwallpaper's basic features listed in the quick migration guide: https://www.youtube.com/watch?v=MnBToq5dSCw
