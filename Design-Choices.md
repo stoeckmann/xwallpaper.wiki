@@ -34,7 +34,7 @@ A summy can be found on its [project website](https://gitlab.gnome.org/GNOME/gdk
 
 ### Xinerama
 
-Xinerama is a multi-monitor extension for X. See Wikipedia's [article](https://en.wikipedia.org/wiki/Xinerama) for an overview. Its feature set has been fully integrated and superseded by RandR. Xinerama extension is still available in X but its library used in conjunction with Xlib is considered unmaintained (see libXinerama in [MAINTAINERS](https://gitlab.freedesktop.org/xorg/doc/xorg-docs/-/blob/master/MAINTAINERS). The Qt toolkit drops support for Xinerama in version 6, further indicating the decline of its importance.
+Xinerama is a multi-monitor extension for X. See Wikipedia's [article](https://en.wikipedia.org/wiki/Xinerama) for an overview. Its feature set has been fully integrated and superseded by RandR. Xinerama extension is still available in X but its library used in conjunction with Xlib is considered unmaintained (see libXinerama in [MAINTAINERS](https://gitlab.freedesktop.org/xorg/doc/xorg-docs/-/blob/master/MAINTAINERS)). The Qt toolkit drops support for Xinerama in version 6, further indicating the decline of its importance.
 
 ### Xlib
 
