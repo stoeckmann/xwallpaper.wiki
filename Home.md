@@ -19,6 +19,12 @@ For the most common case use `xwallpaper --zoom file.jpg`.
 | feh --no-xinerama ...        | xwallpaper --no-randr ...      |
 | feh --xinerama-index INT ... | xwallpaper --output STR ...    |
 
+## FAQ
+
+**Why does xwallpaper exist?**
+
+It avoids legacy libraries which are common among other utilities. See [Design Choices](Design-Choices) for more information and if your setup might benefit from xwallpaper.
+
 ## Video Tutorial
 
 Brodie Robertson created a very nice video overview of xwallpaper's basic features listed in the quick migration guide: https://www.youtube.com/watch?v=MnBToq5dSCw
