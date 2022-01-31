@@ -26,7 +26,7 @@ Let's analyse their technical foundations in this chapter.
 
 The imlib2 library can load many file formats and allows image processing. It either depends on other image libraries like libpng or uses own parser code. The imlib2 library is described in detail [here](https://docs.enlightenment.org/api/imlib2/html/).
 
-It is the successor of imlib and has been succeeded by Evas (overview of EFL can be found on [Wikipedia](https://en.wikipedia.org/wiki/Enlightenment_Foundation_Libraries))). This means that imlib2 is a legacy project. The parsers are of mixed quality. The project itself performs no fuzzing. It is still maintained though and submitted patches are applied.
+It is the successor of imlib and has been succeeded by Evas (overview of EFL can be found on [Wikipedia](https://en.wikipedia.org/wiki/Enlightenment_Foundation_Libraries)). This means that imlib2 is a legacy project. The parsers are of mixed quality. The project itself performs no fuzzing. It is still maintained though and submitted patches are applied.
 
 ### gdk-pixbuf
 
